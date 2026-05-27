@@ -1,0 +1,290 @@
+/* ==================== CUSTOM STYLES ====================*/
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(100, 116, 139, 0.1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(100, 116, 139, 0.5);
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.8);
+}
+
+/* Selection Highlight */
+::selection {
+    background: rgba(59, 130, 246, 0.3);
+    color: inherit;
+}
+
+/* Smooth Transitions */
+* {
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Button Hover Effects */
+button:not(:disabled) {
+    transform: transition transform 0.2s ease;
+}
+
+button:not(:disabled):active {
+    transform: scale(0.98);
+}
+
+/* Input Focus Styles */
+input[type="file"]:focus,
+input[type="radio"]:focus {
+    outline: 2px solid rgba(59, 130, 246, 0.5);
+    outline-offset: 2px;
+}
+
+/* Animation for Loading */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Gradient Text */
+.text-gradient {
+    background: linear-gradient(135deg, #3b82f6, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Glassmorphism Effect */
+.backdrop-blur {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* Smooth Page Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Code Block Styling */
+code, pre {
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', 'Consolas', monospace;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+/* Focus Ring for Accessibility */
+:focus-visible {
+    outline: 2px solid rgba(59, 130, 246, 0.5);
+    outline-offset: 2px;
+}
+
+/* Disable outline for mouse clicks (optional) */
+:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* Content Container Improvements */
+#contentContainer {
+    font-family: 'Georgia', serif;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* Loading Spinner Size */
+#loadingIndicator div div {
+    width: 48px;
+    height: 48px;
+}
+
+/* Model Status Indicator */
+#modelStatusDot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+/* Pulse Animation for Loading */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Progress Bar Animation */
+#progressBar {
+    transition: width 0.3s ease;
+    background: linear-gradient(90deg, #3b82f6, #06b6d4);
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+/* Sentiment Colors */
+.sentiment-positive {
+    color: #10b981;
+}
+
+.sentiment-negative {
+    color: #ef4444;
+}
+
+.sentiment-neutral {
+    color: #6b7280;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+    header {
+        padding: 1rem;
+    }
+
+    header h1 {
+        font-size: 1.875rem;
+    }
+
+    #modelStatus {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 640px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    header p {
+        font-size: 0.875rem;
+    }
+
+    main {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    #controlsPanel {
+        position: relative !important;
+        top: auto !important;
+    }
+
+    #dropZone {
+        padding: 2rem;
+    }
+
+    #dropZone p {
+        font-size: 1rem;
+    }
+}
+
+/* Dark Mode Support (Already applied via Tailwind) */
+body {
+    color-scheme: dark;
+}
+
+/* Accessibility Improvements */
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* Tooltip */
+.tooltip {
+    position: relative;
+}
+
+.tooltip:hover::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    z-index: 1000;
+}
+
+/* File Input Styling */
+#fileInput {
+    display: none;
+}
+
+#dropZone {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#dropZone:hover {
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Results Container Animation */
+#resultsContainer {
+    animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sticky Position Fallback */
+.sticky {
+    position: sticky;
+}
+
+/* High DPI Adjustments */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    * {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* Print Styles */
+@media print {
+    #controlsPanel,
+    #loadModelBtn,
+    button {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+}

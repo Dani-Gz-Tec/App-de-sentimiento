@@ -1,0 +1,85 @@
+# Dependencias y paquetes
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Directorios temporales
+tmp/
+temp/
+.temp/
+
+# Cache del navegador
+.cache/
+.http-cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.sublime-workspace
+
+# Archivos de credenciales
+*.pem
+*.key
+*.cert
+credentials.json
+
+# Archivos de compilación (si se agregan)
+dist/
+build/
+out/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Archivos específicos del proyecto
+.env.example
+secrets/
+private/
+
+# GitHub Pages específico
+.jekyll-cache/
+_site/
+
+# macOS
+.AppleDouble
+.AppleDB
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# Archivos grandes no necesarios
+*.zip
+*.tar.gz
+*.rar
+
+# Node-specific
+.pm2/
+.node_modules/
+
+# Archivos de prueba locales
+test-reports/
+*.test.js
+
+# Configuración local (si extiende)
+local.config.js
