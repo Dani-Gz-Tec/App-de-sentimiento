@@ -25,7 +25,7 @@
 
 ## 🚀 Demo en Vivo
 
-**URL de GitHub Pages:** [`https://github.com/Dani-Gz-Tec/App-de-sentimiento`](https://github.com/Dani-Gz-Tec/App-de-sentimiento)
+**URL de GitHub Pages:** [`https://dani-gz-tec.github.io/App-de-sentimiento/`](https://dani-gz-tec.github.io/App-de-sentimiento/)
 
 > **Nota:** Una vez configurado el repositorio y habilitado GitHub Pages, la aplicación estará disponible en:
 > `https://Dani-Gz-Tec.github.io/App-de-sentimiento`
